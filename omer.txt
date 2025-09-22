@@ -2,3 +2,4 @@ Hi venkat we are studying Git commands!!
 we are learning the second set of commangs
 and learning about the git branching stratergies!!!!
 we are learning some thing new in the git dashboard!!!
+branching stratergy and diffrent commands of git!!!
