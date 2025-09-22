@@ -1,1 +1,3 @@
-Hi venkat we are studying Git commands!!!
+Hi venkat we are studying Git commands!!
+we are learning the second set of commangs
+and learning about the git branching stratergies!!!!
